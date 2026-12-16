@@ -43,7 +43,7 @@ This is my first time using SMD so my layout and routing are a little atrocious.
 Here are a couple screenshots of the PCB:
 
 The RP2040 footprint with decoupling caps, crystal and flash:<br>
-<img width="1151" height="722" alt="MCU Screenshot" src="https://github.com/user-attachments/assets/e5a94654-709c-4f69-a4b7-4e166f5178aa" /><br>
+<img width="736" height="781" alt="MCU Screenshot" src="https://github.com/user-attachments/assets/cf1bf9ff-5bcf-4aaa-8277-3945a7e86a76" /><br>
 
 The whole board:<br>
 <img width="348" height="652" alt="Board Screenshot " src="https://github.com/user-attachments/assets/8f3f3914-35e5-476e-9f36-d30a64fba435" /><br>
